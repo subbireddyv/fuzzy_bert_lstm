@@ -1,0 +1,31 @@
+{
+  "sentiment_metrics": {
+    "accuracy": 0.6847,
+    "f1_macro": 0.5436,
+    "f1_weighted": 0.7365,
+    "auc_roc_macro": 0.8377
+  },
+  "recommendation_metrics": {
+    "5": {
+      "P@K": 0.0,
+      "R@K": 0.0,
+      "NDCG@K": 0.0,
+      "MAP": 0.0
+    },
+    "10": {
+      "P@K": 0.0,
+      "R@K": 0.0,
+      "NDCG@K": 0.0,
+      "MAP": 0.0
+    },
+    "20": {
+      "P@K": 0.0,
+      "R@K": 0.0,
+      "NDCG@K": 0.0,
+      "MAP": 0.0
+    }
+  },
+  "training_epochs": 10,
+  "best_val_acc": 0.7459585838343353,
+  "best_val_loss": 1.0624484382475228
+}

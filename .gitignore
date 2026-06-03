@@ -1,0 +1,26 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Data files
+data/processed.csv
+data/reviews_electronics.json.gz
+
+# Trained model weights
+models/*.pt
+models/*.pth
+models/*.ckpt
+
+# Logs
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
